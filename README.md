@@ -1,50 +1,71 @@
-# Welcome to your Expo app 👋
+#  Escola Mobile
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplicativo mobile desenvolvido com **Expo** e **React Native** para apoiar a gestão escolar.  
+O app facilita o acesso de alunos, professores e coordenadores às informações da escola, permitindo visualizar turmas, atividades, avisos e comunicados de forma rápida e organizada.
 
-## Get started
+---
 
-1. Install dependencies
+##  Como executar o projeto
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+1. Instale as dependências:
 ```bash
-npm run reset-project
+npm install
+```
+2. Inicie o aplicativo:
+```
+npx expo start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Após executar o comando, você pode abrir o app através de:
 
-## Learn more
+- Expo Go (escaneando o QR Code)
 
-To learn more about developing your project with Expo, look at the following resources:
+- Emulador Android
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+- Simulador iOS
 
-## Join the community
+- Build de desenvolvimento
 
-Join our community of developers creating universal apps.
+### Estrutura do Projeto
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+O código principal está na pasta app/, utilizando file-based routing para facilitar a navegação entre telas.
+```
+app/
+ ├─ index.js        # Tela inicial
+ ├─ turma/          # Telas relacionadas a turmas
+ ├─ atividades/     # Telas de atividades
+ └─ avisos/         # Telas de comunicados
+ ```
+
+ ### Resetar o projeto (opcional)
+
+Se quiser reiniciar o projeto do zero:
+```
+npm run reset-project
+
+```
+Esse comando move o código inicial para app-example/ e cria uma nova pasta app/ limpa para desenvolvimento.
+
+### Tecnologias Utilizadas
+
+- Expo
+
+- React Native
+
+- JavaScript / TypeScript
+
+- Expo Router
+
+### Recursos Úteis
+
+- Documentação oficial da Expo
+
+- Guia de Roteamento (Expo Router)
+
+- Tutorial oficial para iniciantes
+
+### Sobre o Projeto
+
+O Escola Mobile faz parte de uma solução educacional voltada para tornar o ambiente escolar mais organizado e acessível.
+Professores podem gerenciar turmas e atividades, enquanto alunos têm acesso claro às suas informações acadêmicas — tudo no mesmo aplicativo.
+
